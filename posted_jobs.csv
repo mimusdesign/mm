@@ -1,4 +1,29 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Development Lead (Solution Architect),Full-time,Bachelor's Degree,,"South Dagon Township, Myanmar",Transportation/Trucking/Railroad,2025-10-31,2027-03-23,"Job Description.
+• Design the target architecture on Google Cloud for our core logistics platform (a large set of microservices that supports our operator, driver and shipper-facing products) to run on its own infrastructure: environments (production, QA and others), networking, access and security.
+• Plan the Kubernetes (GKE) setup, the API gateway, authentication and the service-to-service communication model.
+• Design the data layer and choose sizes: message queue (Kafka), cache (Redis), distributed and relational databases (Ti DB, My SQL, Postgre SQL) and search (Elasticsearch).
+• Review the existing services and libraries, decide what is included, and identify what needs to change for the new setup.
+• Plan the data migration and cutover: sequence, rehearsals, validation and rollback.
+• Set up infrastructure as code (Terraform), deployment (Helm) and the build and deploy pipeline with the Dev Ops team.
+• Design monitoring, logging and alerting, backup and disaster recovery, and secrets handling.
+• Work with the previous platform team to receive knowledge, and write down the gaps and decisions.
+• Size the cloud cost, and recommend ways to reduce it after go-live.
+• Review readiness at each project gate and advise on go or no-go.
+• Document the architecture and train the permanent team so they can run it without you.
+• Support the security review and penetration test, and help fix the findings. Job Requirement
+• 8 or more years in software or infrastructure engineering, including 3 or more years as a solution or cloud architect.
+• Hands-on experience designing and running production systems on Google Cloud, including GKE.
+• Strong Kubernetes, Docker and Helm skills, and infrastructure as code (Terraform).
+• Experience with microservice architectures, preferably Java-based.
+• Solid knowledge of Kafka, Redis and relational databases, plus experience with at least one distributed SQL or search system.
+• Experience planning and leading a production migration or cutover with minimal downtime.
+• Good understanding of cloud security, networking, access control and disaster recovery.
+• Clear communication in English, able to explain design decisions to technical and non-technical people.
+• Able to work with a remote team in another country.
+• Google Cloud Professional Cloud Architect certification is preferred.
+• Experience with Ti DB, Kong, Istio or Cloudflare, and with cloud cost optimisation (Fin Ops), is an advantage.
+• Background in logistics, e-commerce or high-volume transaction platforms, and experience handing a platform over to a new team, is an advantage.",https://www.ninjavan.co/en-mm,https://mm.linkedin.com/company/ninja-van-myanmar,Ninja Van Myanmar,https://www.ninjavan.co/cover.png,Transportation/Trucking/Railroad,2017,Partnership,https://www.ninjavan.co/en-mm,"Yangon, Yangon",Leading last-mile delivery service provider in Myanmar with cutting-edge technology from Singapore.,https://mm.linkedin.com/jobs/view/development-lead-solution-architect-at-ninja-van-myanmar-4502343597,2027-03-23,
 Loans Underwriting (Supervisor / Assistant Supervisor),Full-time,Bachelor's Degree,1 - 2 Years,"Yangon, Myanmar",Banking,2025-05-09,2027-03-23,"Job Purpose Ensure accurate loan application processing and support Unit Head in reliable underwriting decisions. Job Responsibilities Collect and verify all required loan application documents to ensure compliance and eligibility. Communicate with Branch/RM and internal stakeholders to support loan application processes. Prepare and complete Synopsis forms and financial data for submission to the Unit Head. Conduct credit bureau checks and analyse applicants’ creditworthiness for Unit Head review. Prepare to get the report to lawyer & assessor. Prepare site visit reports and verify customer and guarantor information through phone or video calls. Job Specification Any Degree, finance background preferred (or) bachelor’s in finance / related field. Microsoft Office (Work, Excel & Power Point)Minimum 2–3 years of experience in loan processing, credit analysis, or related field Ensure accurate loan application processing through document verification, credit checks, and financial data preparation. Support Unit Head decisions by arranging reports and validating customer and guarantor information. Good internal & external relationship skills. Good team working & communication skills as well as good learning skills. Communicate clearly and professionally with colleagues, customers, and stakeholders.",http://www.shwebank.com,https://mm.linkedin.com/company/shwe-bank,SHWE Bank,https://media.licdn.com/dms/image/v2/D560BAQEzSpPc9L1JGA/img-crop_100/B56ZYd23WSHEAM-/0/1744257645369?e=2147483647&v=beta&t=yD3v5NIYAmF3T8NBWy6X_o2LDmGmhbiRVf4jSEod6QY,Banking,2016,Privately Held,http://www.shwebank.com,"Yangon, Yangon","Shwe Bank obtained a commercial, investment or development banking license from Central Bank of Myanmar on 28th July 2014. 
 Our Head office and very first branch was opened on 11th January 2016 in Yangon, Myanmar. ""To give efficient banking services in both rural & urban areas"" is our goal. Shwe Bank is also a member of Myanmar Payment Union (MPU) and Myanmar Banks Association.
 Not only the domestic retail banking, Shwe Bank is also on International trade services, Electronic Banking (Debit & Credit Cards, ATM, POS), Mobile & Internet Banking and also in Agent Banking.

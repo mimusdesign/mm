@@ -1,4 +1,22 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Senior IT Infrastructure Administrator,Full-time,Bachelor's Degree,3 - 5 Years,"Yangon, Myanmar",Telecommunications,2026-12-24,2027-03-24,"Key Responsibilities 1. Server & System Administration: Manage Windows Server, Active Directory (AD/DC), DNS, DHCP, Group Policy, on-premises Microsoft Exchange, and Linux servers. 2. Storage & Collaboration: Administer Synology NAS, Linux-based Nextcloud, shared storage, access permissions, and data availability. 3. Network & Virtualization: Manage network infrastructure, VLANs, Forti Gate Firewall, Mikro Tik routers, VMware ESXi, and Microsoft Hyper-V. 4. Backup, Security & Monitoring: Manage Veeam and NAS backups, disaster recovery, restore testing, server security hardening, and infrastructure monitoring using Zabbix. 5. Documentation, Projects & Team Leadership: Maintain technical documentation and SOPs, support infrastructure improvement projects, guide junior IT staff, and coordinate daily operations with the IT Manager. Key Requirements.
+• Bachelor's Degree in IT, Computer Science, or a related field.
+• Minimum 3 years of relevant IT Infrastructure / System Administration experience.
+• Strong hands-on experience with Windows Server, Active Directory, and on-premises Microsoft Exchange.
+• Practical experience with Debian/Ubuntu Linux, Synology NAS, and Nextcloud.
+• Knowledge of VMware ESXi, Hyper-V, Veeam Backup, networking, VLANs, Forti Gate, and Mikro Tik.
+• Experience with Zabbix, disaster recovery, security hardening, and technical troubleshooting.
+• Ability to work independently and provide technical guidance to junior staff. Preferred Qualifications
+• Microsoft or Linux certifications (Microsoft, RHCSA, RHCE, LFCS, or equivalent).
+• Hands-on SAP infrastructure administration experience.",http://www.fortune-myanmar.com,https://mm.linkedin.com/company/fortune-international-limited,Fortune International Limited,https://media.licdn.com/dms/image/v2/D560BAQHFfVM80B2dgw/company-logo_200_200/B56Z7gRadeHIAE-/0/1781879122058/fortune_international_limited_logo?e=2147483647&v=beta&t=0sQvMEuieX-VT7geNqd-9FjcZ3ByxhM9tK53w4IZG_M,Telecommunications,1991,Privately Held,http://www.fortune-myanmar.com,Yangon,"Fortune had its humble beginnings in the year 1991 with the vision to become an integral part of Myanmar's development. Starting with the installation and servicing of elevators as its core business, Fortune has matured into a diversified organization focused on the proper infrastructure development in Myanmar. As Myanmar is undergoing unparalleled socio-economic changes, Fortune has established itself as one of the country's leading companies.
+
+Vision
+
+To be a leading contributor in the development of Myanmar through establishing valued relationships and providing quality goods and services characterized by professional standard and integrity.
+
+Mission
+
+Above all else we are committed to enriching lives through economic development in Myanmar. In recognition of this commitment, we are continually striving to raise the bar in the quality of the goods and services we deliver. In pursuit of our goals, we recognize and acknowlege the intrinsic value of each individual and treat all those we serve with respect and integrity. We act in the best interest of the industry professionals we deal with, providing the support they need in their developments. We treat each employee as an esteemed partner in accomplishing our mission and invest greatly in his or her personal development.",https://mm.linkedin.com/jobs/view/senior-it-infrastructure-administrator-at-fortune-international-limited-4504943983,2027-03-24,
 Development Lead (Solution Architect),Full-time,Bachelor's Degree,,"South Dagon Township, Myanmar",Transportation/Trucking/Railroad,2025-10-31,2027-03-23,"Job Description.
 • Design the target architecture on Google Cloud for our core logistics platform (a large set of microservices that supports our operator, driver and shipper-facing products) to run on its own infrastructure: environments (production, QA and others), networking, access and security.
 • Plan the Kubernetes (GKE) setup, the API gateway, authentication and the service-to-service communication model.
